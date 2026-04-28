@@ -1,0 +1,230 @@
+[
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_order.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_badge_rating.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\badge_rating.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_splash_circle_large.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\splash_circle_large.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_btn_cart_circle.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\btn_cart_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_order_success2.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_order_success2.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_try_on.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_try_on.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_btn_logout_bg.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\btn_logout_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_cart.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_order_success.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_order_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_glasses_round.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\glasses_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_splash2.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_splash2.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_splash_circle_small.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\splash_circle_small.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_btn_icon_bg.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\btn_icon_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_signup.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_splash_gradient_line.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\splash_gradient_line.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_profile2.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_profile2.xml"
+    },
+    {
+        "merged": "com.example.visiontry.app-debug-47:/drawable_feature_bg.xml.flat",
+        "source": "com.example.visiontry.app-main-49:/drawable/feature_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_search_bg.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\search_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_splash_pill.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\splash_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_splash_pill_accent.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\splash_pill_accent.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_glasses_wayfarer.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\glasses_wayfarer.xml"
+    },
+    {
+        "merged": "com.example.visiontry.app-debug-47:/layout_activity_product_detail.xml.flat",
+        "source": "com.example.visiontry.app-main-49:/layout/activity_product_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_glasses_classic.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\glasses_classic.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_splash_dot_active.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\splash_dot_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_splash_glow_circle.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\splash_glow_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_product_detail.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_product_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "com.example.visiontry.app-debug-47:/drawable_btn_tryon.xml.flat",
+        "source": "com.example.visiontry.app-main-49:/drawable/btn_tryon.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_face_guide.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\face_guide.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\drawable_splash_dot_inactive.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\drawable\\splash_dot_inactive.xml"
+    },
+    {
+        "merged": "com.example.visiontry.app-debug-47:/drawable_btn_addcart.xml.flat",
+        "source": "com.example.visiontry.app-main-49:/drawable/btn_addcart.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-debug-47:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\12sar\\.gradle\\daemon\\8.11.1\\com.example.visiontry.app-main-49:\\layout\\activity_home.xml"
+    }
+]

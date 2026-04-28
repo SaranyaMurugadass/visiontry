@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">566716303144</string>
+    <string name="google_api_key" translatable="false">AIzaSyDgAj9KpIs0vRtM_u-iE_upFBW9HRdKPEQ</string>
+    <string name="google_app_id" translatable="false">1:566716303144:android:75ca8b0af3878ae8a0b21d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDgAj9KpIs0vRtM_u-iE_upFBW9HRdKPEQ</string>
+    <string name="google_storage_bucket" translatable="false">visiontry-6e22a.firebasestorage.app</string>
+    <string name="project_id" translatable="false">visiontry-6e22a</string>
+</resources>

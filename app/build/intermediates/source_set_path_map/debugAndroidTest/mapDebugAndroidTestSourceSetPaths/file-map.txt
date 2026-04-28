@@ -1,0 +1,5 @@
+com.example.visiontry.test.app-core-1.7.0-0 C:\Users\12sar\.gradle\caches\8.11.1\transforms\1fb32783b90ca0cf8044d72308205c5b\transformed\core-1.7.0\res
+com.example.visiontry.test.app-androidTest-1 C:\Users\12sar\AndroidStudioProjects\VisionTry2\app\build\generated\res\resValues\androidTest\debug
+com.example.visiontry.test.app-mergeDebugAndroidTestResources-2 C:\Users\12sar\AndroidStudioProjects\VisionTry2\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.visiontry.test.app-mergeDebugAndroidTestResources-3 C:\Users\12sar\AndroidStudioProjects\VisionTry2\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.visiontry.test.app-debugAndroidTest-4 C:\Users\12sar\AndroidStudioProjects\VisionTry2\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
